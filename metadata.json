@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Photo Inception",
+  "description": "An application to take a photo, cut out a selected area, and composite a new photo into the cutout space.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
